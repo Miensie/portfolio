@@ -44,7 +44,7 @@ export default function VisionPage() {
               problèmes intéressants sont rarement rangés dans une seule case.
             </p>
             <p>
-              Le logiciel et l&apos;intelligence artificielle ne sont pas une fin pour moi. Ce sont des outils qui
+              Le développement web et de logiciel et l&apos;intelligence artificielle ne sont pas une fin pour moi. Ce sont des outils qui
               traversent toutes les disciplines : ils servent à analyser des données, à simuler des phénomènes, à
               optimiser des systèmes et à concevoir des solutions techniques.
             </p>
@@ -121,7 +121,7 @@ export default function VisionPage() {
           eyebrow="Domaines d'application"
           id="domaines-titre"
           title="Là où je veux contribuer"
-          intro="Ce sont des orientations, pas des réalisations. Quand un de mes projets touche déjà un domaine, je le dis."
+          intro="Ce sont des orientations, pas des réalisations. Je veux contribuer à des projets qui relient plusieurs disciplines, et qui ont un impact concret."
         />
         <div className="grid gap-5 sm:grid-cols-2">
           {applicationFields.map((f, i) => (
