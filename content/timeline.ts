@@ -31,7 +31,7 @@ export const timeline: TimelineItem[] = [
     period: "Juillet et août 2024",
     title: "Stage de première année",
     place: "FabLab Chimie de l'INP-HB",
-    text: "Conception d'un système biochimico-électrique qui produit de l'électricité à partir de plantes.",
+    text: "Conception d'un système biochimico-électrique qui produit de l'électricité à partir de plantes (Phase de documentation).",
   },
   {
     period: "Septembre 2023 à février 2026",

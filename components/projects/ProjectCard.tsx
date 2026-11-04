@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, PlayCircle } from "lucide-react";
 import type { Project } from "@/lib/types";
-import { domains, problems } from "@/content/projects";
+import { domains, problems, projectVideo } from "@/content/projects";
 import { ProjectCover } from "./ProjectCover";
 import { StatusBadge, TechTag } from "@/components/ui/Tags";
 
@@ -10,7 +10,14 @@ export function ProjectCard({ project, headingLevel = 3 }: { project: Project; h
   const mainProblem = project.problems[0] ?? "mesurer";
   return (
     <article className="lift group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white">
-      <ProjectCover problem={mainProblem} />
+      <div className="relative">
+        <ProjectCover problem={mainProblem} />
+        {projectVideo(project) && (
+          <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-night/85 px-2.5 py-1 font-mono text-xs text-paper">
+            <PlayCircle aria-hidden="true" size={14} /> Vidéo
+          </span>
+        )}
+      </div>
       <div className="flex flex-1 flex-col gap-4 p-6">
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <span className="font-mono text-xs uppercase tracking-wide text-electric-ink">{problems[mainProblem]}</span>

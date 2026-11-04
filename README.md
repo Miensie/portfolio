@@ -110,6 +110,32 @@ Tout le texte est dans le dossier `content/` — **aucune page à modifier** :
 
 TypeScript signale immédiatement un champ manquant ou mal orthographié (`npm run typecheck`).
 
+### Ajouter une vidéo de présentation
+
+Chaque projet peut avoir une vidéo, affichée en haut de son étude de cas, avec un badge
+« Vidéo » sur sa carte. Le projet SCCI est marqué `confidential: true` : aucune vidéo ne
+s'affiche pour lui, même si on en ajoute une par erreur.
+
+Dans `content/projects.ts`, ajoutez un champ `video` au projet voulu, avec **une** des deux options :
+
+```ts
+// Option 1 (recommandée) : YouTube, vidéo « non répertoriée » si vous ne voulez pas qu'elle soit publique.
+video: {
+  title: "ChemAI en 2 minutes",
+  youtube: "https://youtu.be/XXXXXXXXXXX",
+  caption: "Démonstration sur un jeu de données d'exemple.", // facultatif
+},
+
+// Option 2 : fichier placé dans public/videos/ (MP4, codec H.264, 25 Mo maximum sur Cloudflare)
+video: {
+  title: "ChemAI en 2 minutes",
+  src: "/videos/chemai.mp4",
+  poster: "/videos/chemai.jpg", // image d'aperçu, facultative
+},
+```
+
+Avec YouTube, le lecteur ne se charge qu'au clic du visiteur : la page reste rapide.
+
 ### Remplacer le CV ou la photo
 
 - CV : remplacer `public/cv/CV_Koffi_Amani.pdf` (même nom). S'il est supprimé, les boutons CV

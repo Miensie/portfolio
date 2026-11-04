@@ -12,7 +12,8 @@ export const site = {
     "Portfolio de KOFFI MIENSIE EZECHIEL AMANI, ingénieur en formation à l'INP-HB. Une base en chimie et génie des procédés, des projets qui mêlent mesure, modélisation, données et logiciel, et une démarche tournée vers l'ingénierie interdisciplinaire.",
   location: "Abidjan, Côte d'Ivoire",
   email: "koffimiensie@gmail.com",
-  github: "https://github.com/Miensie",
+  /** Laissé vide volontairement (propriété intellectuelle) : le lien est alors masqué. */
+  github: "",
   /** Laisser vide tant que le profil n'existe pas : le lien est alors masqué. */
   linkedin: "",
   /** Fichier placé dans /public. S'il est absent, les boutons CV sont masqués automatiquement. */

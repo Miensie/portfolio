@@ -7,7 +7,7 @@ import { cvAvailable } from "@/lib/cv";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contacter KOFFI MIENSIE EZECHIEL AMANI : e-mail, GitHub et CV à télécharger.",
+  description: "Contacter KOFFI MIENSIE EZECHIEL AMANI : e-mail et CV à télécharger.",
   alternates: { canonical: "/contact/" },
 };
 
@@ -29,12 +29,14 @@ export default function ContactPage() {
                 <span className="break-all">{site.email}</span>
               </a>
             </li>
-            <li>
-              <a href={site.github} target="_blank" rel="noopener noreferrer" className={item}>
-                <Github aria-hidden="true" size={20} className="text-electric" />
-                github.com/Miensie<span className="sr-only"> (nouvel onglet)</span>
-              </a>
-            </li>
+            {site.github && (
+              <li>
+                <a href={site.github} target="_blank" rel="noopener noreferrer" className={item}>
+                  <Github aria-hidden="true" size={20} className="text-electric" />
+                  github.com/Miensie<span className="sr-only"> (nouvel onglet)</span>
+                </a>
+              </li>
+            )}
             {site.linkedin && (
               <li>
                 <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className={item}>

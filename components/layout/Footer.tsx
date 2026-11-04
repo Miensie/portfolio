@@ -30,11 +30,13 @@ export function Footer({ hasCv }: { hasCv: boolean }) {
                 {site.email}
               </a>
             </li>
-            <li>
-              <a href={site.github} className="inline-block py-1 hover:text-paper" rel="noopener noreferrer" target="_blank">
-                GitHub
-              </a>
-            </li>
+            {site.github && (
+              <li>
+                <a href={site.github} className="inline-block py-1 hover:text-paper" rel="noopener noreferrer" target="_blank">
+                  GitHub
+                </a>
+              </li>
+            )}
             {site.linkedin && (
               <li>
                 <a href={site.linkedin} className="inline-block py-1 hover:text-paper" rel="noopener noreferrer" target="_blank">

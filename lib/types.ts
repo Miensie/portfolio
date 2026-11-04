@@ -27,6 +27,20 @@ export interface Figure {
   height: number;
 }
 
+/**
+ * Vidéo de présentation d'un projet. Deux possibilités (une seule suffit) :
+ *  - youtube : lien ou identifiant d'une vidéo YouTube (une vidéo « non répertoriée » convient) ;
+ *  - src     : fichier placé dans /public/videos (ex. "/videos/chemai.mp4").
+ */
+export interface ProjectVideo {
+  title: string;
+  youtube?: string;
+  src?: string;
+  /** Image affichée avant la lecture (facultative), ex. "/videos/chemai.jpg". */
+  poster?: string;
+  caption?: string;
+}
+
 export interface Step {
   title: string;
   text: string;
@@ -70,6 +84,10 @@ export interface Project {
   links: ProjectLink[];
   /** Avertissement affiché en tête de page (confidentialité, données fictives…). */
   notice?: string;
+  /** Vidéo de présentation (voir ProjectVideo). */
+  video?: ProjectVideo;
+  /** Projet confidentiel : aucune vidéo n'est jamais affichée, même si le champ `video` est rempli. */
+  confidential?: boolean;
 }
 
 export type SkillLevel = "maitrise" | "pratique" | "apprentissage";

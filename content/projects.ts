@@ -30,8 +30,6 @@ export const statusLabels: Record<ProjectStatus, string> = {
   prototype: "Prototype",
 };
 
-const GH = "https://github.com/Miensie";
-
 export const projects: Project[] = [
   // ───────────────────────────────────────────────────────────────────────────
   {
@@ -51,6 +49,7 @@ export const projects: Project[] = [
     solution:
       "J'ai mis au point une méthode de quantification par FTIR-ATR pour chaque additif, puis un outil Excel VBA qui choisit le modèle d'étalonnage, surveille sa validité dans le temps et garde la trace de chaque résultat.",
     stack: ["FTIR-ATR", "Excel VBA", "UserForms", "Régression pondérée", "Profil d'exactitude"],
+    confidential: true,
     notice:
       "Projet industriel : je ne publie ici aucune formulation, aucune donnée brute ni aucune information interne de l'entreprise. Seules la démarche et l'architecture de l'outil sont décrites.",
     objectives: [
@@ -132,6 +131,10 @@ export const projects: Project[] = [
       "Produire directement le graphique et les conclusions.",
       "Limiter les erreurs par rapport au calcul manuel.",
     ],
+    video: {
+      title: "Présentation du projet de validation de méthodes par profil d'exactitude.",
+      youtube: "https://youtu.be/vmo0FyeRm0U"
+    },
     role:
       "Un de mes enseignants m'a demandé ce projet pour mettre en pratique son cours de validation de méthodes. J'ai développé l'outil et j'y ai ajouté, au-delà de ce qui était demandé, le RMSE, le test d'inadéquation du modèle (lack of fit) et trois modèles d'étalonnage supplémentaires. J'ai ensuite conçu seul la version web.",
     knowledge: [
@@ -176,7 +179,7 @@ export const projects: Project[] = [
       "Publier un jeu de données de démonstration et des captures annotées.",
       "Comparer automatiquement les résultats à des cas publiés.",
     ],
-    links: [{ label: "Code du complément web", href: `${GH}/accuracy`, kind: "code" }],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -202,6 +205,10 @@ export const projects: Project[] = [
       "Mesurer honnêtement l'erreur sur des molécules que le modèle n'a jamais vues.",
       "Rendre la prédiction utilisable sans écrire de code.",
     ],
+    video: {
+      title: "Présentation du projet de prédiction des temps de rétention en chromatographie.",
+      youtube: "https://youtu.be/3Korhw1Q58I"
+    },
     role: "Projet personnel réalisé seul : préparation des données, modélisation, évaluation et application.",
     knowledge: [
       "Chromatographie en phase inverse : la rétention dépend surtout de l'hydrophobie et de la polarité de la molécule.",
@@ -233,14 +240,13 @@ export const projects: Project[] = [
       "L'application Flet permet de saisir un SMILES, de tester des exemples, d'importer un fichier CSV et d'afficher les graphiques d'évaluation.",
     ],
     results: [
-      "Sur le jeu de test, la moitié des prédictions tombent à moins de 32 s du temps mesuré, et 74 % à moins d'une minute.",
-      "J'ai recalculé les métriques ci-dessus à partir des prédictions enregistrées dans le dépôt.",
+      "Les métriques ci-dessus ont été calculées à partir des prédictions enregistrées dans le dépôt.",
     ],
     metrics: [
-      { value: "0,81", label: "R² sur le jeu de test" },
-      { value: "48,6 s", label: "Erreur absolue moyenne" },
-      { value: "74,0 s", label: "RMSE" },
-      { value: "6,1 %", label: "Erreur relative moyenne" },
+      { value: "0,775", label: "R² sur le jeu de test" },
+      { value: "56,215 s", label: "Erreur absolue moyenne" },
+      { value: "82,679 s", label: "RMSE" },
+      { value: "18,2 %", label: "Erreur relative moyenne" },
     ],
     figures: [
       {
@@ -264,7 +270,6 @@ export const projects: Project[] = [
       "Adapter le modèle au système d'un laboratoire par apprentissage par transfert, à partir de quelques dizaines de standards.",
     ],
     links: [
-      { label: "Code du projet", href: `${GH}/Prediction_TR_HPLC`, kind: "code" },
       {
         label: "Article METLIN SMRT (Nature Communications, 2019)",
         href: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6925099/",
@@ -295,6 +300,10 @@ export const projects: Project[] = [
       "Comparer plusieurs familles de modèles sur les mêmes données.",
       "Estimer les paramètres d'un modèle physique à partir de mesures.",
     ],
+    video: {
+      title: "Présentation du projet de modélisation physico-chimique.",
+      youtube: "https://youtu.be/KIvHPfv4lRI"
+    },
     role: "Conception et développement complets.",
     knowledge: [
       "Cinétique chimique et génie de la réaction (réacteur agité continu).",
@@ -324,7 +333,7 @@ export const projects: Project[] = [
       "Les modèles n'ont pas encore été confrontés à des cas industriels.",
     ],
     nextSteps: ["Ajouter des jeux de données d'exemple documentés, avec les résultats attendus."],
-    links: [{ label: "Code", href: `${GH}/PhysioAI`, kind: "code" }],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -349,6 +358,10 @@ export const projects: Project[] = [
       "Implémenter les méthodes de base de la chimiométrie de façon transparente.",
       "Repérer les échantillons atypiques avec des critères statistiques explicites.",
     ],
+    video: {
+      title: "Présentation du projet de chimiométrie dans Excel.",
+      youtube: "https://youtu.be/y0Wr5t6SIiY"
+    },
     role: "Conception et développement complets.",
     knowledge: [
       "Algèbre linéaire : décomposition en valeurs singulières, inversion de matrices.",
@@ -372,7 +385,6 @@ export const projects: Project[] = [
     ],
     results: [
       "Les analyses principales fonctionnent hors ligne, dans Excel.",
-      "Une page de présentation est en ligne sur GitHub Pages.",
     ],
     limits: [
       "Je n'ai pas encore comparé systématiquement les résultats à ceux d'un logiciel de référence.",
@@ -382,10 +394,7 @@ export const projects: Project[] = [
       "Valider les sorties ACP et PLS sur des jeux de données publiés.",
       "Ajouter les prétraitements spectraux (SNV, dérivées de Savitzky-Golay).",
     ],
-    links: [
-      { label: "Page de présentation", href: "https://miensie.github.io/ChemIA/", kind: "demo" },
-      { label: "Code", href: `${GH}/ChemIA`, kind: "code" },
-    ],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -410,6 +419,10 @@ export const projects: Project[] = [
       "Analyser les réponses mesurées dans le même classeur.",
       "Trouver les conditions qui atteignent un objectif.",
     ],
+    video: {
+      title: "Présentation du projet de plans d'expériences dans Excel.",
+      youtube: "https://youtu.be/NIXG7vE2uUA"
+    },
     role: "Conception et développement complets.",
     knowledge: [
       "Plans d'expériences : factoriels, composites centrés, Box-Behnken.",
@@ -437,7 +450,7 @@ export const projects: Project[] = [
       "Les plans de mélange et les plans D-optimaux ne sont pas encore couverts.",
     ],
     nextSteps: ["Ajouter les plans de mélange, utiles en formulation.", "Valider l'outil sur des exemples de la littérature."],
-    links: [{ label: "Code", href: `${GH}/doe`, kind: "code" }],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -461,6 +474,10 @@ export const projects: Project[] = [
       "Réunir les outils qualité courants dans une seule interface.",
       "Appliquer automatiquement les règles de détection des cartes de contrôle.",
     ],
+    video: {
+      title: "Présentation du projet d'outils qualité dans Excel.",
+      youtube: "https://youtu.be/UwH1B-_qg3A"
+    },
     role: "Conception et développement complets.",
     knowledge: [
       "Maîtrise statistique des procédés : cartes de contrôle, règles de Nelson, capabilité.",
@@ -487,7 +504,7 @@ export const projects: Project[] = [
       "Les suggestions de l'IA restent indicatives et doivent être vérifiées par une personne.",
     ],
     nextSteps: ["Ajouter un journal des analyses pour la traçabilité.", "Tester l'outil sur des données réelles d'atelier."],
-    links: [{ label: "Code", href: `${GH}/QHSE`, kind: "code" }],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -512,6 +529,10 @@ export const projects: Project[] = [
       "Calculer les émissions par scope selon le GHG Protocol.",
       "Produire un tableau de bord Excel natif et un rapport.",
     ],
+    video: {
+      title: "Présentation du projet de bilan carbone dans Excel.",
+      youtube: "https://youtu.be/Tcy3x4Syb7s"
+    },
     role: "Conception et développement complets.",
     knowledge: [
       "Comptabilité carbone selon le GHG Protocol : périmètres et scopes.",
@@ -537,7 +558,7 @@ export const projects: Project[] = [
       "Un bilan réglementaire exige une méthode et une vérification qui dépassent cet outil.",
     ],
     nextSteps: ["Indiquer précisément la source et la version de chaque facteur d'émission."],
-    links: [{ label: "Code", href: `${GH}/ESG`, kind: "code" }],
+    links: [],
   },
 
   // ───────────────────────────────────────────────────────────────────────────
@@ -582,14 +603,14 @@ export const projects: Project[] = [
       },
     ],
     architecture: [
-      "Une interface Next.js exportée en site statique sur GitHub Pages.",
+      "Une interface Next.js exportée en site statique.",
       "Une API FastAPI déployée sur Render.",
       "SQLite en développement, PostgreSQL (Supabase) en production, migrations Alembic.",
     ],
     results: ["La première phase est terminée : base, API, interface et déploiement fonctionnent ensemble."],
     limits: ["Le projet est en cours : les modules métier (éditeur, optimisation) restent à livrer."],
     nextSteps: ["Livrer le module Matériaux, puis l'éditeur de formulation avec bilan matière."],
-    links: [{ label: "Code", href: `${GH}/FormulationAI`, kind: "code" }],
+    links: [],
   },
 ];
 
@@ -598,3 +619,8 @@ export function getProject(slug: string): Project | undefined {
 }
 
 export const featuredProjects = projects.filter((p) => p.featured);
+
+/** Vidéo à afficher pour un projet : jamais pour un projet confidentiel. */
+export function projectVideo(p: Project) {
+  return p.confidential ? undefined : p.video;
+}

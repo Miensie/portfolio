@@ -1,0 +1,4 @@
+Placez ici les vidéos de présentation des projets (format MP4, codec H.264).
+Exemple : chemai.mp4, avec une image d'aperçu chemai.jpg (facultative).
+Cloudflare limite chaque fichier à 25 Mo : pour une vidéo plus lourde, utilisez plutôt YouTube (vidéo « non répertoriée »).
+Mode d'emploi complet : README.md, section « Ajouter une vidéo de présentation ».

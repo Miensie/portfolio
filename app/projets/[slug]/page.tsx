@@ -3,11 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, ExternalLink, Github, Info, BookOpen } from "lucide-react";
-import { domains, getProject, problems, projects } from "@/content/projects";
+import { domains, getProject, problems, projectVideo, projects } from "@/content/projects";
 import { method } from "@/content/vision";
 import { StatusBadge, TechTag } from "@/components/ui/Tags";
 import { Reveal } from "@/components/motion/Reveal";
 import { CountUp } from "@/components/motion/CountUp";
+import { ProjectVideo } from "@/components/projects/ProjectVideo";
 import type { ProjectLink } from "@/lib/types";
 
 interface Params {
@@ -47,6 +48,7 @@ export default async function ProjectPage({ params }: Params) {
   const index = projects.findIndex((p) => p.slug === project.slug);
   const next = projects[(index + 1) % projects.length];
   const stepTitle = (i: number) => method[i]?.title ?? "";
+  const video = projectVideo(project);
 
   return (
     <article>
@@ -103,6 +105,19 @@ export default async function ProjectPage({ params }: Params) {
             <Info aria-hidden="true" size={20} className="mt-0.5 shrink-0" />
             <span>{project.notice}</span>
           </p>
+        )}
+
+        {/* Section vidéo : affichée seulement si une vidéo est renseignée (jamais pour un projet confidentiel). */}
+        {video && (
+          <Reveal as="section" className="mb-16" aria-labelledby="video-titre">
+            <p className="font-mono text-xs uppercase tracking-widest text-electric-ink">En vidéo</p>
+            <h2 id="video-titre" className="mb-5 mt-1 text-2xl font-semibold tracking-tight">
+              Présentation du projet
+            </h2>
+            <div className="max-w-4xl">
+              <ProjectVideo video={video} />
+            </div>
+          </Reveal>
         )}
 
         <div className="grid gap-14 lg:grid-cols-[1fr_280px]">
