@@ -22,7 +22,7 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
         <div className="grid items-center gap-10 pb-6 pt-12 sm:pt-16 md:grid-cols-[1.25fr_1fr] md:gap-12">
           <div className="min-w-0">
             <p className="rise font-mono text-[13px] tracking-[0.08em] text-electric-soft">
-              INGÉNIEUR EN FORMATION · CHIMIE ET GÉNIE DES PROCÉDÉS
+              INGÉNIEUR EN FIN DE FORMATION · CHIMIE ET GÉNIE DES PROCÉDÉS
             </p>
             {/* Poste actuel, avec un point qui pulse. */}
             <p
