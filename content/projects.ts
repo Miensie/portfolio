@@ -119,6 +119,10 @@ export const projects: Project[] = [
     domains: ["analyse", "qualite"],
     status: "termine",
     featured: true,
+    video: {
+      title: "Présentation du profil d'exactitude",
+      src: "/videos/Accurary.mp4",
+    },
     summary:
       "Des macros Excel VBA, puis un complément Excel web, qui construisent le profil d'exactitude d'une méthode d'analyse.",
     problem:
@@ -189,6 +193,10 @@ export const projects: Project[] = [
     domains: ["analyse"],
     status: "termine",
     featured: true,
+    video: {
+      title: "Prédiction du temps de rétention",
+      src: "/videos/Pr%C3%A9diction%20RT%20HPLC.mp4",
+    },
     summary:
       "Un modèle XGBoost entraîné sur environ 80 000 molécules du jeu METLIN SMRT prédit le temps de rétention à partir de la seule structure (SMILES).",
     problem:
@@ -282,6 +290,10 @@ export const projects: Project[] = [
     domains: ["procedes"],
     status: "termine",
     featured: true,
+    video: {
+      title: "Présentation de PhysioAI Lab",
+      src: "/videos/Physio%20AI.mp4",
+    },
     summary:
       "Un complément Excel relié à une API Python pour ajuster sur des mesures des modèles empiriques, des modèles physiques et des modèles d'apprentissage automatique.",
     problem:
@@ -335,6 +347,10 @@ export const projects: Project[] = [
     problems: ["modeliser", "outiller"],
     domains: ["analyse", "materiaux"],
     status: "termine",
+    video: {
+      title: "Présentation de ChemAI",
+      src: "/videos/ChemAI.mp4",
+    },
     summary:
       "Un complément Excel qui apporte l'ACP, la PLS, la classification et la détection d'échantillons atypiques directement dans le classeur, sans serveur.",
     problem:
@@ -392,6 +408,10 @@ export const projects: Project[] = [
     problems: ["optimiser"],
     domains: ["procedes", "materiaux"],
     status: "termine",
+    video: {
+      title: "Présentation de DOE·AI",
+      src: "/videos/DOE.mp4",
+    },
     summary:
       "Un complément Excel pour construire un plan d'expériences, analyser les résultats et chercher les conditions optimales.",
     problem:
@@ -444,6 +464,10 @@ export const projects: Project[] = [
     problems: ["mesurer", "outiller"],
     domains: ["qualite"],
     status: "termine",
+    video: {
+      title: "Présentation de QHSE Analyzer Pro",
+      src: "/videos/QHSE%20Analyzer.mp4",
+    },
     summary:
       "Un complément Excel qui réunit Pareto, Ishikawa, AMDEC, cartes de contrôle et indices de capabilité.",
     problem:
@@ -494,6 +518,10 @@ export const projects: Project[] = [
     problems: ["mesurer", "outiller"],
     domains: ["environnement"],
     status: "termine",
+    video: {
+      title: "Présentation de ESG Analyzer Pro",
+      src: "/videos/ESG.mp4",
+    },
     summary:
       "Un complément Excel qui calcule un bilan carbone, scopes 1, 2 et 3, à partir des données d'activité saisies dans le classeur.",
     problem:

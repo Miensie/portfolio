@@ -30,9 +30,7 @@ export default function AboutPage() {
             </h2>
             <p>
               Je suis ingénieur en chimie et génie des procédés, diplômé de l&apos;Institut National Polytechnique
-              Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères. J&apos;ai
-              terminé fin novembre 2026 mon stage d&apos;assistant contrôle qualité à la SCCI, où j&apos;avais également
-              réalisé mon stage de fin d&apos;études.
+              Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères.
             </p>
             <p>
               Mes stages m&apos;ont appris une chose : un problème réel ne demande presque jamais une seule compétence. Pour

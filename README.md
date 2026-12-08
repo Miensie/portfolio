@@ -116,20 +116,14 @@ Chaque projet peut avoir une vidéo, affichée en haut de son étude de cas, ave
 « Vidéo » sur sa carte. Le projet SCCI est marqué `confidential: true` : aucune vidéo ne
 s'affiche pour lui, même si on en ajoute une par erreur.
 
-Dans `content/projects.ts`, ajoutez un champ `video` au projet voulu, avec **une** des deux options :
+Dans `content/projects.ts`, ajoutez un champ `video` au projet voulu et placez le fichier dans `public/videos/`.
+Le lecteur utilise une URL interne, sans charger YouTube :
 
 ```ts
-// Option 1 (recommandée) : YouTube, vidéo « non répertoriée » si vous ne voulez pas qu'elle soit publique.
+// Vidéo MP4 (codec H.264, 25 Mo maximum sur Cloudflare)
 video: {
   title: "ChemAI en 2 minutes",
-  youtube: "https://youtu.be/XXXXXXXXXXX",
-  caption: "Démonstration sur un jeu de données d'exemple.", // facultatif
-},
-
-// Option 2 : fichier placé dans public/videos/ (MP4, codec H.264, 25 Mo maximum sur Cloudflare)
-video: {
-  title: "ChemAI en 2 minutes",
-  src: "/videos/chemai.mp4",
+  src: "/videos/ChemAI.mp4",
   poster: "/videos/chemai.jpg", // image d'aperçu, facultative
 },
 ```

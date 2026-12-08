@@ -6,13 +6,13 @@ export const timeline: TimelineItem[] = [
     period: "Octobre à novembre 2026",
     title: "Stage d'assistant contrôle qualité",
     place: "SCCI, Société pour le Compoundage en Côte d'Ivoire",
-    text: "Contrôle qualité des produits au sein du laboratoire.",
+    text: "Contrôle qualité des produits au sein du laboratoire CPO.",
   },
   {
     period: "Avril à septembre 2026",
-    title: "Stage de fin d'études",
+    title: "Stage de fin de cycle ingénieur",
     place: "SCCI, Société pour le Compoundage en Côte d'Ivoire",
-    text: "Caractérisation quantitative des mélanges-maîtres additifs par spectroscopie FTIR-ATR : modélisation, validation et automatisation.",
+    text: "Caractérisation quantitative des mélanges-maîtres additifs par spectroscopie FTIR-ATR : modélisation et validation.",
   },
   {
     period: "Juillet à septembre 2025",
