@@ -1,84 +1,84 @@
 import type { Metadata } from "next";
-import { Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
-import { PageHeader } from "@/components/ui/Section";
-import { ContactForm } from "@/components/contact/ContactForm";
+import { ArrowRight } from "lucide-react";
+import { Hero } from "@/components/home/Hero";
+import { MethodFlow } from "@/components/home/MethodFlow";
+import { Position } from "@/components/home/Position";
+import { ProjectCard } from "@/components/projects/ProjectCard";
+import { Reveal } from "@/components/motion/Reveal";
+import { ButtonLink } from "@/components/ui/ButtonLink";
+import { Section, SectionHeader } from "@/components/ui/Section";
+import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 import { cvAvailable } from "@/lib/cv";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Contacter KOFFI MIENSIE EZECHIEL AMANI : e-mail et CV à télécharger.",
-  alternates: { canonical: "/contact/" },
+  title: "Accueil",
+  description: site.description,
+  alternates: { canonical: "/" },
 };
 
-const formKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "";
+export default function HomePage() {
+  const featuredProjects = projects.filter((project) => project.featured).slice(0, 4);
 
-export default function ContactPage() {
-  const hasCv = cvAvailable();
-  const item = "flex min-h-12 items-center gap-3 rounded-lg border border-line bg-white px-4 py-3 hover:border-electric";
   return (
     <>
-      <PageHeader eyebrow="Contact" title="Travaillons ensemble" intro={site.opportunities} />
-      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-14 sm:px-6 md:grid-cols-[1fr_1.4fr] lg:px-8">
-        <div>
-          <h2 className="text-2xl font-semibold tracking-tight">Me joindre</h2>
-          <ul className="mt-6 space-y-3">
-            <li>
-              <a href={`mailto:${site.email}`} className={item}>
-                <Mail aria-hidden="true" size={20} className="text-electric" />
-                <span className="break-all">{site.email}</span>
-              </a>
-            </li>
-            {site.github && (
-              <li>
-                <a href={site.github} target="_blank" rel="noopener noreferrer" className={item}>
-                  <Github aria-hidden="true" size={20} className="text-electric" />
-                  github.com/Miensie<span className="sr-only"> (nouvel onglet)</span>
-                </a>
-              </li>
-            )}
-            {site.linkedin && (
-              <li>
-                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className={item}>
-                  <Linkedin aria-hidden="true" size={20} className="text-electric" />
-                  LinkedIn<span className="sr-only"> (nouvel onglet)</span>
-                </a>
-              </li>
-            )}
-            {hasCv && (
-              <li>
-                <a href={site.cvPath} download className={item}>
-                  <Download aria-hidden="true" size={20} className="text-electric" />
-                  Télécharger mon CV (PDF)
-                </a>
-              </li>
-            )}
-            <li className="flex items-center gap-3 px-4 py-3 text-ink-3">
-              <MapPin aria-hidden="true" size={20} />
-              {site.location}
-            </li>
-          </ul>
-        </div>
+      <Hero hasCv={cvAvailable()} />
 
-        <div>
-          <h2 className="text-2xl font-semibold tracking-tight">Écrire un message</h2>
-          <div className="mt-6">
-            {formKey ? (
-              <ContactForm accessKey={formKey} fallbackEmail={site.email} />
-            ) : (
-              <div className="rounded-xl border border-line bg-white p-7">
-                <p className="text-ink-2">Le plus simple est de m&apos;écrire directement par e-mail.</p>
-                <a
-                  href={`mailto:${site.email}?subject=${encodeURIComponent("Contact depuis votre portfolio")}`}
-                  className="mt-5 inline-flex min-h-12 items-center gap-2 rounded-md bg-electric px-5 font-medium text-white hover:bg-electric-ink"
-                >
-                  <Mail aria-hidden="true" size={18} /> Ouvrir ma messagerie
-                </a>
-              </div>
-            )}
-          </div>
+      <Section labelledBy="position-titre">
+        <SectionHeader
+          eyebrow="Mon positionnement"
+          id="position-titre"
+          title="Un socle solide, une ingénierie qui relie"
+          intro="Je pars de la chimie et du génie des procédés, et mobilise les outils adaptés pour comprendre et résoudre des problèmes concrets."
+        />
+        <Position />
+      </Section>
+
+      <Section tone="white" labelledBy="demarche-titre">
+        <SectionHeader
+          eyebrow="Ma démarche"
+          id="demarche-titre"
+          title="Du besoin à une solution utilisable"
+          intro="Chaque projet suit une démarche structurée : comprendre le contexte, s'appuyer sur les connaissances utiles, puis vérifier ce que la solution apporte."
+        />
+        <MethodFlow />
+      </Section>
+
+      <Section labelledBy="projets-titre">
+        <SectionHeader
+          eyebrow="Réalisations"
+          id="projets-titre"
+          title="Des projets, des résultats concrets"
+          intro="Des études de cas qui détaillent le problème, la démarche suivie, les résultats obtenus et les limites."
+        />
+        <div className="grid gap-6 md:grid-cols-2">
+          {featuredProjects.map((project, index) => (
+            <Reveal key={project.slug} delay={index * 100} className="h-full">
+              <ProjectCard project={project} />
+            </Reveal>
+          ))}
         </div>
-      </div>
+        <div className="mt-10 flex justify-center">
+          <ButtonLink href="/projets/" variant="outline-light">
+            Tous les projets <ArrowRight aria-hidden="true" size={18} />
+          </ButtonLink>
+        </div>
+      </Section>
+
+      <Section tone="dark">
+        <Reveal className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+          <div>
+            <p className="font-mono text-[13px] uppercase tracking-[0.08em] text-electric-soft">Et maintenant ?</p>
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-3xl">
+              Échangeons autour de votre besoin.
+            </h2>
+            <p className="mt-3 max-w-2xl text-mist-light">{site.opportunities}</p>
+          </div>
+          <ButtonLink href="/contact/">
+            Me contacter <ArrowRight aria-hidden="true" size={18} />
+          </ButtonLink>
+        </Reveal>
+      </Section>
     </>
   );
 }
