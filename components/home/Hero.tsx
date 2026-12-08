@@ -22,7 +22,7 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
         <div className="grid items-center gap-10 pb-6 pt-12 sm:pt-16 md:grid-cols-[1.25fr_1fr] md:gap-12">
           <div className="min-w-0">
             <p className="rise font-mono text-[13px] tracking-[0.08em] text-electric-soft">
-              INGÉNIEUR EN FIN DE FORMATION · CHIMIE ET GÉNIE DES PROCÉDÉS
+              INGÉNIEUR · CHIMIE ET GÉNIE DES PROCÉDÉS
             </p>
             {/* Poste actuel, avec un point qui pulse. */}
             <p
@@ -57,7 +57,7 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
               className="rise mt-6 max-w-[60ch] text-lg text-mist-light"
               style={{ ["--delay" as string]: "240ms" }}
             >
-              Je suis en fin de formation d&apos;ingénieur à l&apos;INP-HB, en chimie et génie des procédés. La chimie est mon
+              Je suis ingénieur en chimie et génie des procédés, diplômé de l&apos;INP-HB. La chimie est mon
               socle, mais les problèmes qui m&apos;intéressent traversent les disciplines. J&apos;aime partir d&apos;un besoin
               concret, chercher la science qui l&apos;explique, le modéliser, puis construire l&apos;outil ou le prototype qui
               y répond.
@@ -100,7 +100,7 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
           <SpectrumLine />
           <div className="mt-4 flex flex-wrap justify-between gap-x-6 gap-y-2 font-mono text-xs text-mist">
             <span>{site.location}</span>
-            <span>Soutenance d&apos;ingénieur en décembre 2026</span>
+            <span>Ingénieur diplômé de l&apos;INP-HB</span>
           </div>
         </div>
       </div>

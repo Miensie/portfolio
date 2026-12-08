@@ -99,7 +99,7 @@ export const projects: Project[] = [
     limits: [
       "Les modèles valent pour l'instrument, l'accessoire ATR et les produits étudiés.",
       "L'approche univariée suppose que chaque additif possède une bande sans interférence notable.",
-      "Le mémoire sera soutenu en décembre 2026 : les conclusions détaillées ne sont pas encore publiques.",
+      "Les conclusions détaillées du mémoire restent confidentielles.",
     ],
     nextSteps: [
       "Suivre le matériau de référence avec des cartes de contrôle.",
@@ -131,10 +131,6 @@ export const projects: Project[] = [
       "Produire directement le graphique et les conclusions.",
       "Limiter les erreurs par rapport au calcul manuel.",
     ],
-    video: {
-      title: "Présentation du projet de validation de méthodes par profil d'exactitude.",
-      youtube: "https://youtu.be/vmo0FyeRm0U"
-    },
     role:
       "Un de mes enseignants m'a demandé ce projet pour mettre en pratique son cours de validation de méthodes. J'ai développé l'outil et j'y ai ajouté, au-delà de ce qui était demandé, le RMSE, le test d'inadéquation du modèle (lack of fit) et trois modèles d'étalonnage supplémentaires. J'ai ensuite conçu seul la version web.",
     knowledge: [
@@ -205,10 +201,6 @@ export const projects: Project[] = [
       "Mesurer honnêtement l'erreur sur des molécules que le modèle n'a jamais vues.",
       "Rendre la prédiction utilisable sans écrire de code.",
     ],
-    video: {
-      title: "Présentation du projet de prédiction des temps de rétention en chromatographie.",
-      youtube: "https://youtu.be/3Korhw1Q58I"
-    },
     role: "Projet personnel réalisé seul : préparation des données, modélisation, évaluation et application.",
     knowledge: [
       "Chromatographie en phase inverse : la rétention dépend surtout de l'hydrophobie et de la polarité de la molécule.",
@@ -240,13 +232,14 @@ export const projects: Project[] = [
       "L'application Flet permet de saisir un SMILES, de tester des exemples, d'importer un fichier CSV et d'afficher les graphiques d'évaluation.",
     ],
     results: [
-      "Les métriques ci-dessus ont été calculées à partir des prédictions enregistrées dans le dépôt.",
+      "Sur le jeu de test, la moitié des prédictions tombent à moins de 32 s du temps mesuré, et 74 % à moins d'une minute.",
+      "J'ai recalculé les métriques ci-dessus à partir des prédictions enregistrées dans le dépôt.",
     ],
     metrics: [
-      { value: "0,775", label: "R² sur le jeu de test" },
-      { value: "56,215 s", label: "Erreur absolue moyenne" },
-      { value: "82,679 s", label: "RMSE" },
-      { value: "18,2 %", label: "Erreur relative moyenne" },
+      { value: "0,81", label: "R² sur le jeu de test" },
+      { value: "48,6 s", label: "Erreur absolue moyenne" },
+      { value: "74,0 s", label: "RMSE" },
+      { value: "6,1 %", label: "Erreur relative moyenne" },
     ],
     figures: [
       {
@@ -300,10 +293,6 @@ export const projects: Project[] = [
       "Comparer plusieurs familles de modèles sur les mêmes données.",
       "Estimer les paramètres d'un modèle physique à partir de mesures.",
     ],
-    video: {
-      title: "Présentation du projet de modélisation physico-chimique.",
-      youtube: "https://youtu.be/KIvHPfv4lRI"
-    },
     role: "Conception et développement complets.",
     knowledge: [
       "Cinétique chimique et génie de la réaction (réacteur agité continu).",
@@ -358,10 +347,6 @@ export const projects: Project[] = [
       "Implémenter les méthodes de base de la chimiométrie de façon transparente.",
       "Repérer les échantillons atypiques avec des critères statistiques explicites.",
     ],
-    video: {
-      title: "Présentation du projet de chimiométrie dans Excel.",
-      youtube: "https://youtu.be/y0Wr5t6SIiY"
-    },
     role: "Conception et développement complets.",
     knowledge: [
       "Algèbre linéaire : décomposition en valeurs singulières, inversion de matrices.",
@@ -419,10 +404,6 @@ export const projects: Project[] = [
       "Analyser les réponses mesurées dans le même classeur.",
       "Trouver les conditions qui atteignent un objectif.",
     ],
-    video: {
-      title: "Présentation du projet de plans d'expériences dans Excel.",
-      youtube: "https://youtu.be/NIXG7vE2uUA"
-    },
     role: "Conception et développement complets.",
     knowledge: [
       "Plans d'expériences : factoriels, composites centrés, Box-Behnken.",
@@ -474,10 +455,6 @@ export const projects: Project[] = [
       "Réunir les outils qualité courants dans une seule interface.",
       "Appliquer automatiquement les règles de détection des cartes de contrôle.",
     ],
-    video: {
-      title: "Présentation du projet d'outils qualité dans Excel.",
-      youtube: "https://youtu.be/UwH1B-_qg3A"
-    },
     role: "Conception et développement complets.",
     knowledge: [
       "Maîtrise statistique des procédés : cartes de contrôle, règles de Nelson, capabilité.",
@@ -529,10 +506,6 @@ export const projects: Project[] = [
       "Calculer les émissions par scope selon le GHG Protocol.",
       "Produire un tableau de bord Excel natif et un rapport.",
     ],
-    video: {
-      title: "Présentation du projet de bilan carbone dans Excel.",
-      youtube: "https://youtu.be/Tcy3x4Syb7s"
-    },
     role: "Conception et développement complets.",
     knowledge: [
       "Comptabilité carbone selon le GHG Protocol : périmètres et scopes.",

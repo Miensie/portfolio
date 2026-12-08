@@ -3,12 +3,6 @@ import type { TimelineItem } from "@/lib/types";
 /** Parcours, d'après le CV. Du plus récent au plus ancien. */
 export const timeline: TimelineItem[] = [
   {
-    period: "Décembre 2026",
-    title: "Soutenance du mémoire d'ingénieur",
-    place: "INP-HB, Yamoussoukro",
-    upcoming: true,
-  },
-  {
     period: "Depuis octobre 2026",
     title: "Stagiaire assistant contrôle qualité",
     place: "SCCI, Société pour le Compoundage en Côte d'Ivoire",
@@ -31,13 +25,13 @@ export const timeline: TimelineItem[] = [
     period: "Juillet et août 2024",
     title: "Stage de première année",
     place: "FabLab Chimie de l'INP-HB",
-    text: "Conception d'un système biochimico-électrique qui produit de l'électricité à partir de plantes (Phase de documentation).",
+    text: "Conception d'un système biochimico-électrique qui produit de l'électricité à partir de plantes.",
   },
   {
     period: "Septembre 2023 à février 2026",
     title: "Cycle ingénieur",
     place: "INP-HB, Yamoussoukro",
-    text: "Sciences et technologies de la chimie et du génie des procédés, option Chimie Analytique, Matériaux et Polymères.",
+    text: "Sciences et technologies de la chimie et du génie des procédés, option Chimie Analytique, Matériaux et Polymères. Diplôme d'ingénieur obtenu en décembre 2026.",
   },
   {
     period: "Septembre 2021 à avril 2023",

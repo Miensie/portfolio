@@ -6,10 +6,10 @@ export const site = {
   name: "KOFFI MIENSIE EZECHIEL AMANI",
   /** Nom affiché dans la barre de navigation et les titres d'onglet. */
   shortName: "KOFFI MIENSIE EZECHIEL AMANI",
-  initials: "KMEA",
-  title: "Ingénieur en formation, chimie et génie des procédés",
+  initials: "KA",
+  title: "Ingénieur en chimie et génie des procédés",
   description:
-    "Portfolio de KOFFI MIENSIE EZECHIEL AMANI, ingénieur en formation à l'INP-HB. Une base en chimie et génie des procédés, des projets qui mêlent mesure, modélisation, données et logiciel, et une démarche tournée vers l'ingénierie interdisciplinaire.",
+    "Portfolio de KOFFI MIENSIE EZECHIEL AMANI, ingénieur en chimie et génie des procédés diplômé de l'INP-HB. Des projets qui mêlent mesure, modélisation, données et logiciel, et une démarche tournée vers l'ingénierie interdisciplinaire.",
   location: "Abidjan, Côte d'Ivoire",
   email: "koffimiensie@gmail.com",
   /** Laissé vide volontairement (propriété intellectuelle) : le lien est alors masqué. */

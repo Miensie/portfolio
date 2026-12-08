@@ -55,20 +55,19 @@ export const position = [
 /** Domaines d'application visés à long terme : des orientations, pas des réalisations. */
 export const applicationFields = [
   {
-    title: "Transition énergétique",
-    text: "Produire, convertir et stocker l'énergie plus efficacement. C'est un domaine interdisciplinaire, qui va de la chimie des batteries à la physique des plasmas, en passant par la thermodynamique et l'électronique.",
+    title: "Énergie",
+    text: "Produire, convertir et stocker l'énergie plus efficacement. Mon stage au FabLab, sur un système qui tire de l'électricité des plantes, a été un premier contact.",
   },
   {
     title: "Matériaux",
-    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est un domaine très vaste, qui va de la chimie des polymères à la métallurgie, en passant par les composites et les nanomatériaux.",
-  },
-
-  {
-    title: "Environnement et durabilité",
-    text: "Mesurer l'impact d'une activité pour pouvoir le réduire. Faire durer les ressources, ce qui inclut la valorisation des déchets, une piste parmi d'autres.",
+    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est le domaine de mon stage chez SCCI.",
   },
   {
-    title: "Technologies utiles",
-    text: "Concevoir des solutions techniques qui répondent à des problèmes concrets. C'est l'objectif final de mon parcours, où je souhaite relier les disciplines pour créer un impact positif.",
+    title: "Environnement",
+    text: "Mesurer l'impact d'une activité pour pouvoir le réduire. Mon outil de bilan carbone en est une première application.",
+  },
+  {
+    title: "Durabilité",
+    text: "Faire durer les ressources, ce qui inclut la valorisation des déchets, une piste parmi d'autres.",
   },
 ] as const;

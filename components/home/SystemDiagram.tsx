@@ -8,8 +8,8 @@ const nodes = [
   { label: "CHIMIE", x: 250, y: 52 },
   { label: "PROCÉDÉS", x: 418, y: 118 },
   { label: "MATÉRIAUX", x: 452, y: 262 },
-  { label: "PROGRAMMATION", x: 432, y: 408 },
-  { label: "AUTOMATISATION", x: 68, y: 408 },
+  { label: "LOGICIEL", x: 432, y: 408 },
+  { label: "MÉCANIQUE", x: 68, y: 408 },
   { label: "PHYSIQUE", x: 48, y: 262 },
   { label: "DONNÉES · IA", x: 82, y: 118 },
 ];

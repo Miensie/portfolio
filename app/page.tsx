@@ -1,134 +1,84 @@
-import Link from "next/link";
-import { ArrowRight, Mail } from "lucide-react";
-import { Hero } from "@/components/home/Hero";
-import { MethodFlow } from "@/components/home/MethodFlow";
-import { Position } from "@/components/home/Position";
-import { Section, SectionHeader } from "@/components/ui/Section";
-import { ProjectCard } from "@/components/projects/ProjectCard";
-import { Timeline } from "@/components/ui/Timeline";
-import { ButtonLink } from "@/components/ui/ButtonLink";
-import { Reveal } from "@/components/motion/Reveal";
-import { featuredProjects } from "@/content/projects";
-import { solutions } from "@/content/solutions";
-import { timeline } from "@/content/timeline";
+import type { Metadata } from "next";
+import { Download, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { PageHeader } from "@/components/ui/Section";
+import { ContactForm } from "@/components/contact/ContactForm";
 import { site } from "@/content/site";
 import { cvAvailable } from "@/lib/cv";
 
-export default function HomePage() {
+export const metadata: Metadata = {
+  title: "Contact",
+  description: "Contacter KOFFI MIENSIE EZECHIEL AMANI : e-mail et CV à télécharger.",
+  alternates: { canonical: "/contact/" },
+};
+
+const formKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY ?? "";
+
+export default function ContactPage() {
   const hasCv = cvAvailable();
+  const item = "flex min-h-12 items-center gap-3 rounded-lg border border-line bg-white px-4 py-3 hover:border-electric";
   return (
     <>
-      <Hero hasCv={hasCv} />
-
-      <Section labelledBy="demarche-titre">
-        <SectionHeader
-          eyebrow="01 · Ma démarche"
-          id="demarche-titre"
-          title="La même méthode, quel que soit le domaine"
-          intro="Un dosage par spectroscopie, un modèle de réacteur ou un outil de contrôle qualité : chaque projet suit ces cinq étapes. On les retrouve dans toutes mes études de cas."
-        />
-        <MethodFlow />
-      </Section>
-
-      <Section tone="white" labelledBy="position-titre">
-        <SectionHeader
-          eyebrow="02 · Où j'en suis"
-          id="position-titre"
-          title="Ce que je sais faire, ce que j'apprends, où je vais"
-          intro="Je tiens à séparer ces trois choses. Un recruteur doit savoir ce qui est prouvé, ce qui est en cours et ce qui relève de l'ambition."
-        />
-        <Position />
-      </Section>
-
-      <Section labelledBy="projets-titre">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <SectionHeader
-            eyebrow="03 · Projets"
-            id="projets-titre"
-            title="Des problèmes d'ingénierie, pas seulement de chimie"
-          />
-          <div className="mb-10">
-            <ButtonLink href="/projets/" variant="text">
-              Tous les projets <ArrowRight aria-hidden="true" size={16} />
-            </ButtonLink>
-          </div>
-        </div>
-        <div className="grid gap-6 md:grid-cols-2">
-          {featuredProjects.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 2) * 140}>
-              <ProjectCard project={p} />
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      <Section tone="dark" labelledBy="valeur-titre">
-        <SectionHeader
-          dark
-          eyebrow="04 · Ce que j'apporte"
-          id="valeur-titre"
-          title="Des problèmes concrets auxquels je peux contribuer dès maintenant"
-        />
-        <div className="grid border-t border-night-line sm:grid-cols-2 lg:grid-cols-4">
-          {solutions.slice(0, 4).map((s, i) => (
-            <Reveal key={s.title} delay={i * 120} className="border-b border-night-line py-7 pr-6">
-              <p className="font-mono text-[13px] text-electric-soft">{String(i + 1).padStart(2, "0")}</p>
-              <h3 className="mt-2 text-lg font-semibold">{s.title}</h3>
-              <p className="mt-2 text-[15px] text-mist-light">{s.text}</p>
-              {s.example && (
-                <Link href={`/projets/${s.example.slug}/`} className="mt-3 inline-block py-1 text-sm text-mist hover:text-paper">
-                  Exemple : {s.example.label}
-                </Link>
-              )}
-            </Reveal>
-          ))}
-        </div>
-        <div className="mt-8">
-          <Link href="/solutions/" className="inline-flex min-h-11 items-center gap-1.5 font-medium text-electric-soft hover:underline">
-            Voir toutes les contributions possibles <ArrowRight aria-hidden="true" size={16} />
-          </Link>
-        </div>
-      </Section>
-
-      <Section labelledBy="parcours-titre">
-        <div className="grid gap-12 md:grid-cols-[1fr_1.6fr]">
-          <div>
-            <SectionHeader
-              eyebrow="05 · Parcours"
-              id="parcours-titre"
-              title="Une formation, trois stages, trois réalisations"
-              intro="Chaque stage m'a demandé de passer de la théorie à quelque chose qui fonctionne : un système de production d'énergie, un logiciel de validation, une méthode de contrôle industrielle."
-            />
-            <ButtonLink href="/a-propos/" variant="text">
-              Mon parcours en détail <ArrowRight aria-hidden="true" size={16} />
-            </ButtonLink>
-          </div>
-          <Reveal>
-            <Timeline items={timeline.slice(0, 5)} />
-          </Reveal>
-        </div>
-      </Section>
-
-      <section aria-labelledby="cta-titre" className="bg-night text-paper">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-end justify-between gap-8 px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-          <Reveal className="max-w-2xl">
-            <h2 id="cta-titre" className="text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
-              Vous avez un problème qui ne rentre pas dans une seule discipline ?
-            </h2>
-            <p className="mt-4 text-lg text-mist-light">{site.opportunities}</p>
-          </Reveal>
-          <Reveal delay={150} className="flex flex-wrap gap-3">
-            <ButtonLink href="/contact/">
-              <Mail aria-hidden="true" size={18} /> Me contacter
-            </ButtonLink>
-            {hasCv && (
-              <ButtonLink href={site.cvPath} variant="outline-dark" download>
-                Télécharger mon CV
-              </ButtonLink>
+      <PageHeader eyebrow="Contact" title="Travaillons ensemble" intro={site.opportunities} />
+      <div className="mx-auto grid max-w-6xl gap-12 px-4 py-14 sm:px-6 md:grid-cols-[1fr_1.4fr] lg:px-8">
+        <div>
+          <h2 className="text-2xl font-semibold tracking-tight">Me joindre</h2>
+          <ul className="mt-6 space-y-3">
+            <li>
+              <a href={`mailto:${site.email}`} className={item}>
+                <Mail aria-hidden="true" size={20} className="text-electric" />
+                <span className="break-all">{site.email}</span>
+              </a>
+            </li>
+            {site.github && (
+              <li>
+                <a href={site.github} target="_blank" rel="noopener noreferrer" className={item}>
+                  <Github aria-hidden="true" size={20} className="text-electric" />
+                  github.com/Miensie<span className="sr-only"> (nouvel onglet)</span>
+                </a>
+              </li>
             )}
-          </Reveal>
+            {site.linkedin && (
+              <li>
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className={item}>
+                  <Linkedin aria-hidden="true" size={20} className="text-electric" />
+                  LinkedIn<span className="sr-only"> (nouvel onglet)</span>
+                </a>
+              </li>
+            )}
+            {hasCv && (
+              <li>
+                <a href={site.cvPath} download className={item}>
+                  <Download aria-hidden="true" size={20} className="text-electric" />
+                  Télécharger mon CV (PDF)
+                </a>
+              </li>
+            )}
+            <li className="flex items-center gap-3 px-4 py-3 text-ink-3">
+              <MapPin aria-hidden="true" size={20} />
+              {site.location}
+            </li>
+          </ul>
         </div>
-      </section>
+
+        <div>
+          <h2 className="text-2xl font-semibold tracking-tight">Écrire un message</h2>
+          <div className="mt-6">
+            {formKey ? (
+              <ContactForm accessKey={formKey} fallbackEmail={site.email} />
+            ) : (
+              <div className="rounded-xl border border-line bg-white p-7">
+                <p className="text-ink-2">Le plus simple est de m&apos;écrire directement par e-mail.</p>
+                <a
+                  href={`mailto:${site.email}?subject=${encodeURIComponent("Contact depuis votre portfolio")}`}
+                  className="mt-5 inline-flex min-h-12 items-center gap-2 rounded-md bg-electric px-5 font-medium text-white hover:bg-electric-ink"
+                >
+                  <Mail aria-hidden="true" size={18} /> Ouvrir ma messagerie
+                </a>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
     </>
   );
 }

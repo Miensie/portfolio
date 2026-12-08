@@ -9,7 +9,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "À propos",
   description:
-    "Qui je suis : ingénieur en formation en chimie et génie des procédés à l'INP-HB, avec une démarche interdisciplinaire qui relie mesure, modélisation, données et logiciel.",
+    "Qui je suis : ingénieur en chimie et génie des procédés diplômé de l'INP-HB, avec une démarche interdisciplinaire qui relie mesure, modélisation, données et logiciel.",
   alternates: { canonical: "/a-propos/" },
 };
 
@@ -19,7 +19,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="À propos"
         title="Une base en chimie, une démarche d'ingénieur"
-        intro="Je ne me vois ni comme un pur chimiste, ni comme un développeur. Je me forme pour comprendre des systèmes et construire des solutions."
+        intro="Je ne me vois ni comme un pur chimiste, ni comme un développeur, mais comme un ingénieur qui cherche à comprendre des systèmes et à construire des solutions."
       />
 
       <Section labelledBy="qui-titre">
@@ -29,8 +29,8 @@ export default function AboutPage() {
               Qui je suis
             </h2>
             <p>
-              Je suis élève-ingénieur à l&apos;Institut National Polytechnique Houphouët-Boigny (INP-HB) de Yamoussoukro, en
-              chimie et génie des procédés, option Chimie Analytique, Matériaux et Polymères. Depuis octobre 2026, je
+              Je suis ingénieur en chimie et génie des procédés, diplômé en décembre 2026 de l&apos;Institut National
+              Polytechnique Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères. Depuis octobre 2026, je
               suis stagiaire assistant contrôle qualité à la SCCI, où j&apos;avais réalisé mon stage de fin d&apos;études.
             </p>
             <p>
