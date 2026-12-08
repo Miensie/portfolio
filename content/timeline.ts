@@ -3,11 +3,10 @@ import type { TimelineItem } from "@/lib/types";
 /** Parcours, d'après le CV. Du plus récent au plus ancien. */
 export const timeline: TimelineItem[] = [
   {
-    period: "Depuis octobre 2026",
-    title: "Stagiaire assistant contrôle qualité",
+    period: "Octobre à novembre 2026",
+    title: "Stage d'assistant contrôle qualité",
     place: "SCCI, Société pour le Compoundage en Côte d'Ivoire",
     text: "Contrôle qualité des produits au sein du laboratoire.",
-    current: true,
   },
   {
     period: "Avril à septembre 2026",

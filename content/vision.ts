@@ -60,7 +60,7 @@ export const applicationFields = [
   },
   {
     title: "Matériaux",
-    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est le domaine de mon stage chez SCCI.",
+    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est notamment ce que j'ai exploré lors de mes stages à la SCCI.",
   },
   {
     title: "Environnement",

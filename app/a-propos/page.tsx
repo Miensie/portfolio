@@ -19,7 +19,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="À propos"
         title="Une base en chimie, une démarche d'ingénieur"
-        intro="Je ne me vois ni comme un pur chimiste, ni comme un développeur, mais comme un ingénieur qui cherche à comprendre des systèmes et à construire des solutions."
+        intro="Je ne me vois ni comme un pur chimiste, ni comme un développeur, mais comme un ingénieur qui cherche à comprendre les phénomènes et à concevoir des solutions."
       />
 
       <Section labelledBy="qui-titre">
@@ -29,9 +29,10 @@ export default function AboutPage() {
               Qui je suis
             </h2>
             <p>
-              Je suis ingénieur en chimie et génie des procédés, diplômé en décembre 2026 de l&apos;Institut National
-              Polytechnique Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères. Depuis octobre 2026, je
-              suis stagiaire assistant contrôle qualité à la SCCI, où j&apos;avais réalisé mon stage de fin d&apos;études.
+              Je suis ingénieur en chimie et génie des procédés, diplômé de l&apos;Institut National Polytechnique
+              Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères. J&apos;ai
+              terminé fin novembre 2026 mon stage d&apos;assistant contrôle qualité à la SCCI, où j&apos;avais également
+              réalisé mon stage de fin d&apos;études.
             </p>
             <p>
               Mes stages m&apos;ont appris une chose : un problème réel ne demande presque jamais une seule compétence. Pour

@@ -20,7 +20,7 @@ export const site = {
   cvPath: "/cv/CV_Koffi_Amani.pdf",
   /** À ADAPTER : type de poste ou de mission recherché. */
   opportunities:
-    "Je cherche un premier poste d'ingénieur où il faut comprendre un procédé, un matériau ou une mesure, le modéliser, puis construire la solution qui manque.",
+    "Je cherche un premier poste d'ingénieur où analyser des phénomènes liés aux procédés, aux matériaux ou à la mesure, puis mobiliser la modélisation et les outils adaptés pour résoudre des problèmes concrets.",
   /** URL publique, définie par la variable d'environnement NEXT_PUBLIC_SITE_URL. */
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
 } as const;

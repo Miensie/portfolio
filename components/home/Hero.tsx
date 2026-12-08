@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { SpectrumLine } from "./SpectrumLine";
 import { SystemDiagram } from "./SystemDiagram";
 
-const TITLE = "Comprendre un système, le modéliser, puis construire ce qui l'améliore.";
+const TITLE = "Comprendre un phénomène, le modéliser, puis concevoir une solution concrète.";
 
 export function Hero({ hasCv }: { hasCv: boolean }) {
   return (
@@ -24,27 +24,19 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
             <p className="rise font-mono text-[13px] tracking-[0.08em] text-electric-soft">
               INGÉNIEUR · CHIMIE ET GÉNIE DES PROCÉDÉS
             </p>
-            {/* Poste actuel, avec un point qui pulse. */}
-            <p
-              className="rise mt-4 inline-flex items-center gap-2.5 rounded-full border border-night-line bg-night-2/80 px-3.5 py-1.5 text-sm text-mist-light"
-              style={{ ["--delay" as string]: "60ms" }}
-            >
-              <span aria-hidden="true" className="ping relative size-2 shrink-0 rounded-full bg-emerald-400" />
-              Actuellement stagiaire assistant contrôle qualité à la SCCI
-            </p>
             <h1
               id="hero-titre"
               aria-label={TITLE}
               className="mt-5 max-w-[17ch] text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl lg:text-[3.6rem]"
             >
-              {/* Chaque mot apparaît à son tour ; « système » est souligné ensuite. */}
+              {/* Chaque mot apparaît à son tour ; « phénomène » est souligné ensuite. */}
               {TITLE.split(" ").map((word, i) => (
                 <span key={i} aria-hidden="true">
                   <span className="word" style={{ ["--delay" as string]: `${120 + i * 70}ms` }}>
-                    {word.startsWith("système") ? (
+                    {word.startsWith("phénomène") ? (
                       <>
-                        <span className="highlight">système</span>
-                        {word.slice("système".length)}
+                        <span className="highlight">phénomène</span>
+                        {word.slice("phénomène".length)}
                       </>
                     ) : (
                       word
@@ -58,9 +50,9 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
               style={{ ["--delay" as string]: "240ms" }}
             >
               Je suis ingénieur en chimie et génie des procédés, diplômé de l&apos;INP-HB. La chimie est mon
-              socle, mais les problèmes qui m&apos;intéressent traversent les disciplines. J&apos;aime partir d&apos;un besoin
-              concret, chercher la science qui l&apos;explique, le modéliser, puis construire l&apos;outil ou le prototype qui
-              y répond.
+              socle, mais les problèmes qui m&apos;intéressent traversent les disciplines. J&apos;aime partir d&apos;un
+              problème concret, comprendre le phénomène en jeu, le modéliser, puis mobiliser les bons outils pour
+              proposer une solution utile.
             </p>
             <div className="rise mt-9 flex flex-wrap gap-3" style={{ ["--delay" as string]: "360ms" }}>
               <ButtonLink href="/projets/">
