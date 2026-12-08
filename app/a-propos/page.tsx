@@ -35,7 +35,7 @@ export default function AboutPage() {
             <p>
               Mes stages m&apos;ont appris une chose : un problème réel ne demande presque jamais une seule compétence. Pour
               doser un additif dans un plastique, il m&apos;a fallu de la spectroscopie, de la statistique, de la métrologie
-              et de la programmation. Pour valider une méthode d&apos;analyse, il m&apos;a fallu écrire un logiciel.
+              et de la programmation. Pour valider une méthode d&apos;analyse, il m&apos;a fallu concevoir un outil excel.
             </p>
             <p>
               C&apos;est pour cela que je construis une approche interdisciplinaire. Mon socle reste la chimie et le génie
