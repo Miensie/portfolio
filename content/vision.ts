@@ -39,7 +39,7 @@ export const position = [
   {
     label: "En exploration",
     title: "Ce que j'apprends",
-    text: "Physique appliquée, transferts, mécanique, simulation numérique, électronique et automatisation. Je les approfondis un à un, souvent à travers un projet.",
+    text: "Sciences fondamentales et physique appliquée, sciences des matériaux, intelligence artificielle, simulation numérique, électronique et automatisation. Des compétences que je construis pour relier les disciplines et concevoir des solutions utiles.",
     href: "/competences/#exploration",
     cta: "Voir mes axes d'apprentissage",
   },
