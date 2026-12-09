@@ -60,7 +60,7 @@ export const applicationFields = [
   },
   {
     title: "Matériaux",
-    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est notamment ce que j'ai exploré lors de mes stages à la SCCI.",
+    text: "Concevoir et contrôler des matériaux dont on maîtrise les propriétés. C'est notamment ce que j'ai exploré en partie lors de mon stage de fin d'études, sur la caractérisation quantitative des mélanges-maîtres additifs.",
   },
   {
     title: "Environnement",

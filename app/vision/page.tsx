@@ -44,7 +44,7 @@ export default function VisionPage() {
               problèmes intéressants sont rarement rangés dans une seule case.
             </p>
             <p>
-              Le logiciel et l&apos;intelligence artificielle ne sont pas une fin pour moi. Ce sont des outils qui
+              La programmation et l&apos;intelligence artificielle ne sont pas une fin pour moi. Ce sont des outils qui
               traversent toutes les disciplines : ils servent à analyser des données, à simuler des phénomènes, à
               optimiser des systèmes et à concevoir des solutions techniques.
             </p>
