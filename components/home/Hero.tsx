@@ -49,10 +49,10 @@ export function Hero({ hasCv }: { hasCv: boolean }) {
               className="rise mt-6 max-w-[60ch] text-lg text-mist-light"
               style={{ ["--delay" as string]: "240ms" }}
             >
-              J&apos;ai soutenu mon cycle d&apos;ingénieur en chimie et génie des procédés à l&apos;INP-HB. Le diplôme officiel
-              est en attente de remise. La chimie reste mon socle, mais les problèmes qui m&apos;intéressent traversent
-              les disciplines. J&apos;aime partir d&apos;un problème concret, comprendre le phénomène en jeu, le modéliser,
-              puis mobiliser les bons outils pour proposer une solution utile.
+              J&apos;ai soutenu mon mémoire de fin de cycle d&apos;ingénieur en chimie et génie des procédés à l&apos;INP-HB.
+              La chimie reste mon socle, mais les problèmes qui m&apos;intéressent traversent les disciplines. J&apos;aime
+              partir d&apos;un problème concret, comprendre le phénomène en jeu, le modéliser, puis mobiliser les bons outils
+              pour proposer une solution utile.
             </p>
             <div className="rise mt-9 flex flex-wrap gap-3" style={{ ["--delay" as string]: "360ms" }}>
               <ButtonLink href="/projets/">

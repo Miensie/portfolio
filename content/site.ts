@@ -9,7 +9,7 @@ export const site = {
   initials: "KMEA",
   title: "Ingénieur en chimie et génie des procédés",
   description:
-    "Portfolio de KOFFI MIENSIE EZECHIEL AMANI, candidat au diplôme d'ingénieur en chimie et génie des procédés de l'INP-HB. Après une soutenance validée, découvrez des projets qui mêlent mesure, modélisation, données et logiciel.",
+    "Portfolio de KOFFI MIENSIE EZECHIEL AMANI, qui a soutenu son mémoire de fin de cycle d'ingénieur en chimie et génie des procédés à l'INP-HB. Découvrez des projets qui mêlent mesure, modélisation, données et logiciel.",
   location: "Abidjan, Côte d'Ivoire",
   email: "koffimiensie@gmail.com",
   /** Laissé vide volontairement (propriété intellectuelle) : le lien est alors masqué. */
