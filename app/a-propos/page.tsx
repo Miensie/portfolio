@@ -9,7 +9,7 @@ import { Reveal } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "À propos",
   description:
-    "Qui je suis : ingénieur en chimie et génie des procédés diplômé de l'INP-HB, avec une démarche interdisciplinaire qui relie mesure, modélisation, données et logiciel.",
+    "Qui je suis : candidat au diplôme d'ingénieur en chimie et génie des procédés à l'INP-HB, après une soutenance validée, avec une démarche interdisciplinaire qui relie mesure, modélisation, données et logiciel.",
   alternates: { canonical: "/a-propos/" },
 };
 
@@ -29,8 +29,9 @@ export default function AboutPage() {
               Qui je suis
             </h2>
             <p>
-              Je suis ingénieur en chimie et génie des procédés, diplômé de l&apos;Institut National Polytechnique
-              Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères.
+              J&apos;ai terminé mon cycle d&apos;ingénieur en chimie et génie des procédés à l&apos;Institut National Polytechnique
+              Houphouët-Boigny (INP-HB) de Yamoussoukro, option Chimie Analytique, Matériaux et Polymères. Ma soutenance
+              est validée ; je suis actuellement en attente de la remise officielle de mon diplôme.
             </p>
             <p>
               Mes stages m&apos;ont appris une chose : un problème réel ne demande presque jamais une seule compétence. Pour

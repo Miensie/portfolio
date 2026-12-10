@@ -30,7 +30,7 @@ export const timeline: TimelineItem[] = [
     period: "Septembre 2023 à février 2026",
     title: "Cycle ingénieur",
     place: "INP-HB, Yamoussoukro",
-    text: "Sciences et technologies de la chimie et du génie des procédés, option Chimie Analytique, Matériaux et Polymères. Diplôme d'ingénieur obtenu en décembre 2026.",
+    text: "Sciences et technologies de la chimie et du génie des procédés, option Chimie Analytique, Matériaux et Polymères. Soutenance validée ; diplôme en attente de remise.",
   },
   {
     period: "Septembre 2021 à avril 2023",

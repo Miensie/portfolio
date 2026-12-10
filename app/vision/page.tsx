@@ -34,9 +34,9 @@ export default function VisionPage() {
           <SectionHeader eyebrow="Mon identité d'ingénieur" id="identite-titre" title="Une base en chimie, une ambition plus large" />
           <Reveal className="space-y-5 text-lg text-ink-2">
             <p>
-              Je suis ingénieur en chimie et génie des procédés, avec une orientation en chimie analytique, matériaux et
-              polymères. C&apos;est une base solide, et je compte bien m&apos;en servir. Mais mon ambition ne s&apos;arrête
-              pas à une spécialité chimique.
+              Ma formation d&apos;ingénieur en chimie et génie des procédés est orientée vers la chimie analytique, les matériaux
+              et les polymères. J&apos;ai validé ma soutenance et je suis en attente de mon diplôme. C&apos;est une base solide,
+              que je compte bien développer. Mais mon ambition ne s&apos;arrête pas à une spécialité chimique.
             </p>
             <p>
               Je veux construire une vraie culture d&apos;ingénieur généraliste : être capable de comprendre, de modéliser
