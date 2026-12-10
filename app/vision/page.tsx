@@ -35,8 +35,7 @@ export default function VisionPage() {
           <Reveal className="space-y-5 text-lg text-ink-2">
             <p>
               Ma formation d&apos;ingénieur en chimie et génie des procédés est orientée vers la chimie analytique, les matériaux
-              et les polymères. J&apos;ai soutenu mon mémoire de fin de cycle d&apos;ingénieur. C&apos;est une base solide, que je
-              compte bien développer. Mais mon ambition ne s&apos;arrête pas à une spécialité chimique.
+              et les polymères. C&apos;est une base solide, que je compte bien développer. Mais mon ambition ne s&apos;arrête pas à une spécialité chimique.
             </p>
             <p>
               Je veux construire une vraie culture d&apos;ingénieur généraliste : être capable de comprendre, de modéliser
